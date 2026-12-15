@@ -36,7 +36,7 @@
 # Build stage
 FROM alpine:3.25.0 AS build
 # renovate: datasource=github-tags depName=pgbouncer/pgbouncer
-ARG REPO_TAG=pgbouncer_1_26_1
+ARG REPO_TAG=pgbouncer_1_26_2
 
 # Install build dependencies
 RUN apk add -U --no-cache \
